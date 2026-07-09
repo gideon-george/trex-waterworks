@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-mist font-body text-ink antialiased;
+  }
+
+  /* Visible, consistent focus states for keyboard users */
+  :focus-visible {
+    @apply outline-none ring-2 ring-water ring-offset-2 ring-offset-mist;
+  }
+
+  ::selection {
+    @apply bg-navy text-white;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors duration-200;
+  }
+
+  .btn-primary {
+    @apply btn bg-navy text-white hover:bg-navy-deep;
+  }
+
+  .btn-whatsapp {
+    @apply btn bg-whatsapp text-navy-900 hover:bg-[#1fbf5b];
+  }
+
+  .btn-outline {
+    @apply btn border border-steel bg-white text-navy hover:border-navy hover:bg-mist;
+  }
+
+  .btn-ghost-light {
+    @apply btn border border-white/30 bg-white/5 text-white hover:bg-white/15;
+  }
+}
