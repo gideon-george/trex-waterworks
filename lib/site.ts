@@ -3,9 +3,9 @@
  * See README.md ("Editing the site") for a non-developer guide.
  */
 
-// TODO: replace with the real production domain once the site is deployed
+// TODO: replace with the real production domain once one is purchased
 // (e.g. https://trexplumbings.com). Used for SEO metadata + sitemap.
-export const SITE_URL = "https://trex-waterworks.vercel.app";
+export const SITE_URL = "https://gideon-george.github.io/trex-waterworks";
 
 export const BUSINESS = {
   name: "Trexco",
